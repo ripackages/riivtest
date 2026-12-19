@@ -1,0 +1,15 @@
+Package: riivtest
+Title: A Design-Based Approach to Test LATE Assumptions
+Version: 0.0.0.9000
+Authors@R: 
+    person("Peizan", "Sheng", , "peizan@uchicago.edu", role = c("aut", "cre"))
+Description: Constructs valid p-values for testing LATE assumptions.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    utils
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
